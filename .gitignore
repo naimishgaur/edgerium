@@ -1,0 +1,10 @@
+# Build output
+Edgerium.app/
+
+# macOS
+.DS_Store
+
+# Bun / Node
+node_modules/
+bun.lockb
+*.log
